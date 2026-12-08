@@ -1,3 +1,7 @@
+[settings]
+lockfile = true
+minimum_release_age = "7d"
+
 [tools]
 direnv = "2.37.1"
 go = "1.25.2"
